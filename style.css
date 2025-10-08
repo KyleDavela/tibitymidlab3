@@ -1,0 +1,32 @@
+
+.parent {
+    width: 1200px;
+    margin: auto;
+}
+
+    
+.div1 {
+    width: 1600px;
+    background-image: url('img/Site-community-image.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: fit-content;
+    color: rgb(255, 255, 255);
+    float: left;
+}
+
+.div6 {
+    width: 1200px;
+    background-color: rgba(56, 61, 56, 0.726);
+}
+
+.div7 {
+    padding: 2%;
+    background-color: rgba(56, 61, 56, 0.726);
+    width: 400px;
+    float: right;
+}
+
+        
+        
