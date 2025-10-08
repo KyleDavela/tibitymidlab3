@@ -1,0 +1,93 @@
+
+.parent {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+
+
+p {
+    font-family: "Arial", "Helvetica", sans-serif;
+  }
+
+/* predictable sizing */
+*, *::before, *::after { box-sizing: border-box; }
+    
+/* .div1 {
+    grid-column: span 5 / span 5;
+    text-align:center;
+    background-color: white;
+    width: auto;
+}
+
+.body_content{
+    border: 1px solid blue;
+}
+
+.div2 {
+    grid-row: span 4 / span 4;
+    grid-row-start: 2;
+    background-color: aquamarine;
+    width: 30%;
+    height: auto;
+}
+
+.div3 {
+    grid-column: span 4 / span 4;
+    grid-row: span 4 / span 4;
+    grid-row-start: 2;
+    background-color: antiquewhite;
+    width: auto;
+    height: auto;
+} */
+        
+
+.div1{
+    width: 1185px;
+    height: 100px;
+    text-align: center;
+    background-image: -webkit-image-set(url('../img/Site-community-image.webp') 1x, url('../img/Site-community-image.webp') 2x);
+    background-size: cover;     /* Or use 'contain' based on your need */
+    background-position: center;
+    background-repeat: no-repeat;
+    justify-content: center; /* centers horizontally */
+    align-items: center;     /* centers vertically */
+
+}
+
+.body_content{
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+    
+
+}
+
+.div2{
+    width: 300px;
+    float:left;
+    text-align: left;
+}
+
+.div2 nav{
+    padding: 5px;
+    text-align: center;
+}
+
+.div3{
+    width: 900px;
+    float:right;
+    background-image: -webkit-image-set(url('../img/OIF.webp') 1x, url('../img/OIF.webp') 2x);
+    background-size: cover;     /* Or use 'contain' based on your need */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: darken; /* or multiply */
+    color: white;
+}
+
+.div3 img{
+    width: 100%;
+    height: auto;
+    filter: brightness(50%);
+}
